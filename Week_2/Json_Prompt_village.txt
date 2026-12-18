@@ -1,0 +1,14 @@
+{
+  "subject": {
+    "primary": "A beautiful village has celebration day, peoples gathering"
+  },
+  "context": "Lively Village from Tamil nadu, hosting celebration gathering with various activities like Kabbadi,Karagattam,Orriadi,shopkeepers selling sweets, bangles,flowers,people walking towards the gathering from different streets to reach the main event location",
+  "action": "People going to the Gathering Walking, Kabadi players are playing the game, shop keepers selling their goods, peoples watching the various activities in the gathering and suprising on the event ",
+  "location": "A village sitting under a huge mountain, the whole village needs to shown in the eagle view, where the houses of the village, temple, mosque and chruch needs to be placed and the gathering ground, events happening in the village all needs to be covered",
+  "aesthetic": {
+    "style": "Photorealistic candid documentary photography",
+    "lighting": "Soft natural late-afternoon daylight with warm glow from the lit brass oil lamps, balanced shadows, and no harsh flash",
+    "color_palette": "Warm sandstone earth tones contrasted against deep crimson red, antique gold, ivory white, and vibrant silk saree accents",
+    "composition": "Top level Eagle view angle which shows the entire village activity in a festive day"
+  }
+}
